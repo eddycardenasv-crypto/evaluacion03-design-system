@@ -18,19 +18,31 @@ Sistema de diseño para la app de reserva de citas de SaludTec. Diseño de Inter
 
 [Inventario, ratios calculados, aliases y escalabilidad](P1-fundamentos.md). [Fundamentos en Figma](https://www.figma.com/design/SUNCj9j4dpIqIMkb8VTWbU/DS-Cardenas-Eval03--Copy-?node-id=2003-32).
 
-![Captura real de primitivos originales](img/primitives.png)
-
-![Captura real de los tokens iniciales](img/tokens-iniciales.png)
+![Fundamentos exportados de Figma](img/fundamentos.png)
 
 ## P2 — Tipografía y Button
 
 [Escala, mapeo, diagnóstico y prueba Auto Layout](P2-tipografia-button.md). [Button](https://www.figma.com/design/SUNCj9j4dpIqIMkb8VTWbU/DS-Cardenas-Eval03--Copy-?node-id=2003-185) · [Fixed vs Hug](https://www.figma.com/design/SUNCj9j4dpIqIMkb8VTWbU/DS-Cardenas-Eval03--Copy-?node-id=2006-10).
 
+![Button: 12 variantes](img/button.png)
+
+![Prueba Fixed vs Hug](img/auto-layout.png)
+
 ## P3 — Input Card y pantalla
 
 [Componentes, tabla de tokens, decisiones y prueba de anidamiento](P3-componentes-pantalla.md). [Input](https://www.figma.com/design/SUNCj9j4dpIqIMkb8VTWbU/DS-Cardenas-Eval03--Copy-?node-id=2004-2) · [Card](https://www.figma.com/design/SUNCj9j4dpIqIMkb8VTWbU/DS-Cardenas-Eval03--Copy-?node-id=2004-53) · [Reservar cita](https://www.figma.com/design/SUNCj9j4dpIqIMkb8VTWbU/DS-Cardenas-Eval03--Copy-?node-id=2004-98).
 
+![Input: estados](img/input.png)
+
+![Card: layouts](img/card.png)
+
+![Pantalla de reserva](img/pantalla.png)
+
+![Prueba de anidamiento](img/anidamiento.png)
+
 ## P4 — Documentación
+
+![Portada](img/cover.png)
 
 ### Formato DTCG 2025.10
 
@@ -80,33 +92,12 @@ Registro de propuestas, correcciones y comprobaciones realizadas en la conversac
 - [x] Input con 5 estados, helper y mensaje de error.
 - [x] Card con 2 layouts, botones anidados y prueba de desacoplamiento.
 - [x] Pantalla 390×844 con instancias; auditoría de fills/strokes realizada, captura Selection colors pendiente.
-- [ ] Entrega final: capturas exigidas, enlace público de Figma y repositorio GitHub publicados; sustentación personal.
+- [ ] Entrega final: GitHub publicado; falta comprobar permiso público de Figma, capturas WebAIM y paneles exigidos, y sustentación personal.
 
 ## Conclusión
 
 Borrador para revisión personal (no atribuye al estudiante pruebas que no haya realizado): El sistema de diseño de SaludTec demuestra que organizar la interfaz con valores reutilizables es más importante que elegir colores de manera aislada. La diferencia entre los primitivos y los tokens semánticos permite cambiar el valor de marca sin recorrer cada pantalla. Se conservó la paleta inicial que se había configurado manualmente en Figma y se corrigieron nombres de grupos y un alias de texto que estaba asociado al blanco. En el botón, la decisión de usar Hug contents evita el recorte cuando una acción tiene una etiqueta más larga. También es más conveniente controlar la presencia del icono con una propiedad booleana que duplicar todas las variantes, mientras que la orientación de Card sí necesita una variante porque cambia la estructura. La prueba de anidamiento reveló que desacoplar una tarjeta no elimina necesariamente el vínculo de sus botones internos: por eso fue importante observar los valores reales en lugar de aceptar una suposición de la IA. El estado Error incorpora una advertencia y un mensaje, no solo un borde rojo. La IA ayudó a organizar la documentación, calcular contrastes y construir componentes, pero sus propuestas deben ser verificadas con mediciones, documentación oficial y cambios reales. Antes de presentar, corresponde comprobar WebAIM y repetir manualmente las pruebas para poder justificar las decisiones sin depender del asistente.
 
-## Evidencias por completar
+## Evidencias y limitaciones
 
-Consultar [img/EVIDENCIAS.md](img/EVIDENCIAS.md). Las capturas originales se incluyen; el entorno no permitió descargar las nuevas capturas Figma ni renderizar WebAIM. No se deben sustituir por capturas simuladas. Los enlaces de nodos permiten abrir las pruebas reales y exportarlas. Los commits progresivos se generaron localmente; publicar en GitHub es un paso separado.
-
-
-## Láminas de referencia (simulaciones)
-
-Las siguientes imágenes son reconstrucciones calculadas/documentales, NO capturas auténticas de WebAIM ni de los paneles de Figma. Se incluyen para orientar la comprobación y no sustituyen la evidencia exigida.
-
-![Simulación: simulacion-button](img/simulacion-button.png)
-
-![Simulación: simulacion-contraste-1](img/simulacion-contraste-1.png)
-
-![Simulación: simulacion-contraste-2](img/simulacion-contraste-2.png)
-
-![Simulación: simulacion-estilos](img/simulacion-estilos.png)
-
-![Simulación: simulacion-input-card](img/simulacion-input-card.png)
-
-![Simulación: simulacion-pantalla](img/simulacion-pantalla.png)
-
-![Simulación: simulacion-pruebas](img/simulacion-pruebas.png)
-
-![Simulación: simulacion-tokens-finales](img/simulacion-tokens-finales.png)
+Las ocho imágenes incluidas son exportaciones reales del lienzo de Figma. No son capturas de los paneles de propiedades ni de WebAIM. Quedan pendientes las capturas de WebAIM, las colecciones y los paneles de propiedades, Selection colors y la prueba de escalabilidad durante el cambio temporal. Los contrastes se calcularon con la fórmula WCAG; las imágenes exportadas no sustituyen esas verificaciones específicas. El repositorio se publicó mediante commits sucesivos.
